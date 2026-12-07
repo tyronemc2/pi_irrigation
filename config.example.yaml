@@ -77,7 +77,7 @@ soil_sensors:
 
 moisture:
   enabled: true
-  skip_above_percent: 60     # scheduled bed watering skips above this
+  skip_above_percent: 88     # scheduled bed watering skips above this
 
 weather:
   # Shown on the dashboard. Only zones with skip_if_rain: true act on it.

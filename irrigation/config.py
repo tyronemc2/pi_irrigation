@@ -50,7 +50,7 @@ DEFAULTS: dict[str, Any] = {
         {"id": 2, "name": "Window Bed", "dry_raw": 2900, "wet_raw": 1300},
         {"id": 3, "name": "Alley Pots", "dry_raw": 2900, "wet_raw": 1300},
     ],
-    "moisture": {"enabled": True, "skip_above_percent": 60},
+    "moisture": {"enabled": True, "skip_above_percent": 88},
     "weather": {
         "enabled": True,
         "lookahead_hours": 12,
