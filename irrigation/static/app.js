@@ -125,7 +125,7 @@ function renderZones() {
       <div class="zone-head"><h3>${esc(z.name)}</h3><p class="state">${esc(zoneState(z))}</p></div>
       ${body}
       <div class="run-row"><span>Water now</span>
-        ${[5, 10, 15].map((m) => `<button class="btn small water" data-run="${z.id}" data-min="${m}" ${online && !running && !queued ? "" : "disabled"}>${m} min</button>`).join("")}
+        ${[2, 5, 10].map((m) => `<button class="btn small water" data-run="${z.id}" data-min="${m}" ${online && !running && !queued ? "" : "disabled"}>${m} min</button>`).join("")}
         ${running || queued ? `<button class="btn small stop" data-stop="${z.id}">${running ? "Stop" : "Cancel"}</button>` : ""}
       </div></article>`;
   }).join("");
